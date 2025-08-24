@@ -29,20 +29,22 @@ Analyze Google search trends using **PyTrends** and explore results in an intera
 ---
 
 ## 📂 Project Structure
+google-trends-analysis/
 ├── outputs/
-│ ├── interest_over_time.csv
-│ ├── interest_by_region.csv
-│ ├── related_queries.csv
-│ ├── quick_stats.csv
-│ ├── interest_over_time_monthly.csv
-│ └── related_queries_plots/
-│ ├── Google_related_queries.png
-│ ├── Amazon_related_queries.png
-│ └── Microsoft_related_queries.png
-├── dashboard.py # Streamlit dashboard
-├── data_collection.ipynb # Jupyter notebook for data collection
-├── requirements.txt # Python dependencies
-└── README.md # Project documentation
+│   ├── interest_over_time.csv
+│   ├── interest_by_region.csv
+│   ├── related_queries.csv
+│   ├── quick_stats.csv
+│   ├── interest_over_time_monthly.csv
+│   └── related_queries_plots/
+│       ├── Google_related_queries.png
+│       ├── Amazon_related_queries.png
+│       └── Microsoft_related_queries.png
+├── dashboard.py             # Streamlit dashboard
+├── data_collection.ipynb    # Jupyter notebook for data collection
+├── requirements.txt         # Python dependencies
+└── README.md                # Project documentation
+
 
 ## ⚙️ Installation & Usage
 

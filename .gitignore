@@ -1,0 +1,12 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Output files (optional if you don't want to upload CSVs)
+outputs/*.csv
+outputs/related_queries_plots/*.png
+
+# Environment files
+*.env
