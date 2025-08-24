@@ -4,12 +4,6 @@ This project analyzes **Google Trends data** for the top three tech giants – *
 
 ---
 
-# 📊 Google Trends Analysis – Tech Companies (Google, Amazon, Microsoft)
-
-Analyze Google search trends using **PyTrends** and explore results in an interactive **Streamlit** dashboard.
-
----
-
 ## 🚀 Features
 - Pulls Google Trends data via **PyTrends**
 - Saves tidy CSVs:
